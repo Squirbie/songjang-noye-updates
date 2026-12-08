@@ -1,12 +1,12 @@
 {
   "v": 1,
   "dev": {
-    "version": "3.20.7",
-    "file": "songjang-noye-v3.20.7.zip",
-    "size": 5487311,
-    "sha256": "6a0216136489147bc2beaf459801d44b85146597627a2deb72ad0f81b288aa54",
-    "sig": "OQV7KkEC/C1uWL8IsH6bwmgzL0L1/jg6wILy10ul9b/8hxmr2KRDSZfA3u3lvHn8EiMwH4vOgOrXQ8kcm5C+ayieZS4MT8ONQbXNBLxM3Ek9AUPX1chbX0qL2D7+R0fSvWJ9mL3oRtT+bsIkOYPH9LfMTPWZOwBvIrZKTqJ4gW84vKILgva/pvCA+bxns2C9aHUsW7FuPCzPxF8n3zdtVtgp5/7Nr16AXiSUacf7WM4AOqT/0szAdu5dmiTLYOXP1gfuSoqjlbx4wat/P8ASbZezGakxcbgiZJpdwZd3aGVsiDwRd8d5wcu076Qp6OF2RnLLmmIx24KeMo1M55shOH1FlKi9L7mHOZ75JT/3F+Cy4UmB2MINmE91cvufMeJcQFzDJeUPJlfnCIa5FrYIApKfrpLZduNdaLk27WDRWMKTjPg02qmMK1T47E4eSwmKmeOdldCyEOOodAnZxSIMfYmdMjAy0bSAqlew82vaLwwmbhcsXb2WnHDK6raPUlfY",
-    "at": "2026-12-08T04:51:28.934Z"
+    "version": "3.20.8",
+    "file": "songjang-noye-v3.20.8.zip",
+    "size": 5488002,
+    "sha256": "75a3e607439c087c586e8c770dd1cd73056c3adddadd8d4bcab08861fc1f5b8a",
+    "sig": "KHstVwxB5N9FvIVwyOdWM8y/9nMxn7T4ksv4ubGDpQKkSXB+RKVRd4/ELgM3QHpOepwGmsgfH7p0rWA0g1kCZrCGWG+rN3T1B0oPkNwQUL5d9QAwOgbOkFjrLquvUhkvT1DTWUtN4fRw1sjXM7Cb4Qng6scsVbGQbZ9Q+BTZKFfKTjsOPm+U1U4oq5tLlr8by7/c6WibdQVaggDmu1BqHBdNcf0wIEdCa6RHrhhzJtfAjbVU6Z63D6sPp7oQSfBvdbfdYLKgPn/reJmb203HIcCbRcQko0U+Bzyt3qUR+pol1F30CEsWzSXMmqkN/iiiBHEszj4AqkZTsgkuhHXbJv9TlC3xrq0Fey+EbJqdEwFdcDaTYuhj+B+BTt9zt11jCg3zjkk0e/rMB/AZ4nOd8jC+EgJlwDFY8h0/hsxFKq4rMTFF8zXQmY9+oMo74s6+1Em9+xLM6g9nibxq44752xLhyuvhlr6Mpr/NHvKdaNQDmj0Xg+CvEL/DGvl4J8rs",
+    "at": "2026-12-08T05:16:11.206Z"
   },
   "stable": {
     "version": "3.14.0",
