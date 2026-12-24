@@ -9,11 +9,11 @@
     "at": "2026-12-23T09:10:01.041Z"
   },
   "stable": {
-    "version": "3.26.10",
-    "file": "songjang-noye-v3.26.10.zip",
-    "size": 5562703,
-    "sha256": "8fea022d0215edb866a6a127cee2ea033c26352ebf257b6cfe2157ba2c8db6f7",
-    "sig": "Gk73zMKz81ikT+FXuMPubHNGz+85SszKbfxoZeX0CJkdDg4NC77hhP/ygTL8zhnK3Rqhxwm2OPFGRwRelNOV+3aHBHHV4JeSlOZwVdCMkUS+1ERIqbAelzdnXvHSKe5eRRSatk2Jj9F48EDP/PAVk9ILaqdlMgfOYizCcs0BPT1AAL8T7JVBKFigFt8M2eMqOLq4Ehj9x96vqcFVmFFoY5EscOhpT9Nvm1LJFomcAuZLdgBA2sr1EjJV5WP4EbAhF05MbptTQUUKAu1HEA/0QPhWxjkfb3jD/fG9S98VU71onud7WN5uBX3v8cd+nd8zRPxjoXF7no9OwByBBXptkrhIyNRrCjxgdLcRCdlqU8vEwkIGbTWGy584+S5k/Idrowsin3HYn+6Susc8juAqBNDpVtSx6ZCO7H5l8T3Y56m9lkl/vmeQu/WPWRPNqeSQIxlRDk4D9SUQbEKSYnkOoNeHoaNymM8scB5LWSfuShPMQCTL3ucMCNxDNzY7l3Bd",
-    "at": "2026-12-17T04:14:38.813Z"
+    "version": "3.26.20",
+    "file": "songjang-noye-v3.26.20.zip",
+    "size": 5667569,
+    "sha256": "c204c1c88c5393a5a7969a285d3c79954c4e162cd7115b5aad38daec5011c251",
+    "sig": "sNpWq455iNd04Gb1jERV6YL3E9qf1GA6JPAXjgKV4IdKNmskzEx195qyLvg3AC3bZNZkj/gHA8lOYgHgfYHdsIcBrU5BZpNNt/KgFAOcVLY8gP7llXiTm0j6Mii+qo3eJzeyGDZuwhtDWVGrEa3bLy7oeq51DZVolrMj8JvWLWeOPDxNj1+xqS7Na2s95kFr+zjxvEdU07Dvitg7JD81hUVm89LGvuxDiIwY9nS2SKwIaR9qw9QMtWifye/Du0n6JxS7nrayq8tWoxzYrsB3ZGAU9ag4c4Mv2BD9PEiHTQZbR5VR3fWVJWSat/EesCgkyemjpknFsk4MiSZqV0QEpgnh37ENoZcbatDXRJs3CFmfnIeNQVE0rZAw/+IK6xwUrrW/mxmOQdL9OsDkyW36bgzyFzVDjbStnwxYxjt1W+16uKUv4m4rEHb3eH85HK4z7HBiHMchPiXZY4CNr+p5PtmT4Z7T8+wiDHzOHHN/Pf77UORa0YOm/FvLdvm3un6I",
+    "at": "2026-12-23T09:10:01.041Z"
   }
 }
